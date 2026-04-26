@@ -1,0 +1,34 @@
+INSTRUCCIONES PARA DESCARGAR EL SERVIDOR DE MINECRAFT
+==================================================
+
+Paso 1: Descarga manual del servidor
+-------------------------------------
+1. Abre tu navegador web
+2. Ve a: https://www.minecraft.net/en-us/download/server
+3. Haz clic en el botón de descarga para obtener el archivo server.jar
+4. Alternativamente, puedes descargar directamente:
+   https://piston-data.mojang.com/v1/objects/f69c284232d7c7580bd89a5a4931c3581eae1378/server.jar
+
+Paso 2: Mueve el archivo descargado
+-------------------------------------
+1. Copia el archivo server.jar descargado
+2. Pégalo en esta carpeta: C:\Users\Lenovo\minecraft-server-2\
+
+Paso 3: Inicia el servidor
+-------------------------------------
+1. Haz doble clic en start-server.bat
+2. El servidor se iniciará y creará los archivos necesarios
+3. La primera vez puede tardar unos minutos
+
+ARCHIVOS YA CONFIGURADOS:
+- eula.txt: Acepta los términos de uso
+- server.properties: Configuración básica del servidor
+- start-server.bat: Script para iniciar el servidor
+
+INFORMACIÓN IMPORTANTE:
+- Puerto del servidor: 25565
+- Memoria asignada: 1GB mínimo, 2GB máximo
+- Versión: Compatible con Minecraft 1.19.x
+- Máximo de jugadores: 20
+
+Una vez que hayas descargado el server.jar, ejecuta start-server.bat
